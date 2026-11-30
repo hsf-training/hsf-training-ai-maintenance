@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Agent-assisted maintenance of HSF Training modules"
+abstract: >-
+  A knowledge base and library of maintenance procedures (Agent Skills) that
+  lets maintainers of the HEP Software Foundation (HSF) training modules use
+  their own coding agent to keep lessons building, update outdated software
+  and links, clean up legacy files, and keep shared configuration consistent
+  across the repositories of the hsf-training GitHub organization.
+authors:
+  - family-names: "Hernández Villanueva"
+    given-names: "Michel"
+    orcid: "https://orcid.org/0000-0002-6322-5587"
+  - family-names: "Rios Tascon"
+    given-names: "Andres"
+    orcid: "https://orcid.org/0000-0003-3282-2634"
+repository-code: "https://github.com/hsf-training/hsf-training-ai-maintenance"
+keywords:
+  - HEP Software Foundation
+  - training
+  - maintenance
+  - coding agents
+  - agent skills
+  - high-energy physics
+license: CC-BY-4.0
